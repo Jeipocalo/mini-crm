@@ -11,6 +11,11 @@ const config: Config = {
       colors: {
         background: "var(--background)",
         foreground: "var(--foreground)",
+        brand: {
+          DEFAULT: "#4f46e5",
+          dark: "#4338ca",
+          light: "#eef2ff",
+        },
       },
     },
   },
